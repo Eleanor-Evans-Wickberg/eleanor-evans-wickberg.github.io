@@ -49,6 +49,7 @@ h3{font:700 1.5rem var(--body);margin-bottom:.4rem}
 .btn{display:inline-block;background:var(--ink);color:var(--paper);padding:.7rem 1.4rem;border-radius:99px;font-weight:700;text-decoration:none;border:3px solid var(--ink);margin:.3rem .4rem .3rem 0;transition:transform .2s,background .2s;cursor:pointer;font-family:var(--body);font-size:1rem}
 .btn:hover{background:var(--pink);transform:rotate(-3deg)}
 .btn.alt{background:var(--sun);color:var(--ink)}
+details{border-top:2px solid var(--ink);padding:.5rem 0}details:last-of-type{margin-bottom:.8rem}summary{font-weight:700;cursor:pointer;padding:.2rem 0}details ul{padding-left:1.2rem;margin:.4rem 0 .6rem;max-width:60ch}
 .short{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;margin-top:1rem}
 .short div{border:3px solid var(--ink);border-radius:14px;padding:1.1rem;background:#fff}
 .tabs{margin-bottom:1.5rem}.tabs button[aria-pressed=true]{background:var(--pink)}
@@ -73,7 +74,7 @@ footer{text-align:center;padding:2rem;font-size:.9rem}
 <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main">
   <a href="#home">Home</a><a href="#plays">Plays</a><a href="#film">Film</a><a href="#gallery">Gallery</a>
-  <a href="#experimental">Experimental</a><a href="#more">More about EEW</a><a href="#contact">Contact me</a>
+  <a href="#contact">Contact me</a>
   <small>Playwright · Filmmaker</small>
 </nav>
 
@@ -88,9 +89,7 @@ footer{text-align:center;padding:2rem;font-size:.9rem}
   </div>
   <div class="bio" style="margin-top:3rem">
     <span class="tag">Hello!</span>
-    <p>I’m Eleanor, a playwright originally from Dallas, Texas and currently based in Brooklyn, New York.<del>As an artist I strongly believe that, although life can at times be a reflection of art, art is really more of a reflection of life.</del> I’m all about exploring the human condition–it’s vital to our very existence. 
-I’m called to write stories about people being people because at the end of the day I think we can all relate to that. As a writer I love to laugh (who doesn’t), but I also love to cry. Most of all, I love to think. I do not, however, love to sing. I’m extremely passionate about asking the big question: How? Why? And ultimately, for what?
-</p>
+    <p>I’m Eleanor, a playwright originally from Dallas, Texas and currently based in Brooklyn, New York. <del>As an artist I strongly believe that, although life can at times be a reflection of art, art is really more of a reflection of life.</del> I’m all about exploring the human condition–it’s vital to our very existence. I’m called to write stories about people being people because at the end of the day I think we can all relate to that. As a writer I love to laugh (who doesn’t), but I also love to cry. Most of all, I love to think. I do not, however, love to sing. I’m extremely passionate about asking the big question: How? Why? And ultimately, for what?</p>
     <a class="btn" href="#plays">Read the plays</a><a class="btn alt" href="#film">Watch the films</a>
   </div>
 </section>
@@ -131,33 +130,32 @@ I’m called to write stories about people being people because at the end of th
   <a class="btn" href="https://www.youtube.com/@eleanorevans-wickberg2912" target="_blank" rel="noopener">YouTube</a>
   <a class="btn" href="https://vimeo.com/eleanorew" target="_blank" rel="noopener">Vimeo</a>
 </section>
-
-<!-- COMING SOON -->
-<section id="experimental" class="soon"><h2>Coming soon</h2><p>Experimental &amp; interactive work is on its way.</p></section>
-<section id="more" class="soon"><h2>Coming soon</h2><p>More about Eleanor is on its way.</p></section>
 </main>
 <footer>© <span id="yr"></span> Eleanor Evans Wickberg</footer>
 
 <script>
 /* ===== EDIT YOUR CONTENT HERE ===== */
 const plays=[
- {id:'dream-world',title:'Hope Springs Internal',text:'[ It's 2008 and fourteen-year-old Charlotte, a self-proclaimed “performance artist," is about to get her big break at the Chicago Middle School Arts Festival. Unfortunately for Charlotte, her Mom and her two sisters—Darcy, an ex-ballerina, and Amelia, a precocious violin “prodigy”—just don’t understand her. If only her Dad, who’s busy helping Obama get elected, would show up and rescue her. . . Part family drama, part wacky comedy, and part coming-of-age story, Hope Springs Internal is an angst-filled journey into girlhood, politics, and what it means to be an artist.]',imgs:['images/hope1.jpg','images/hope2.jpg','images/hope3.jpg'],video:'https://vimeo.com/eleanorew'},
- {id:'play-two',title:'[He's Not Like That]',text:'[Max, a member of the Rho Kappa fraternity, has just been accused of rape by his ex-girlfriend Jessica. As part of an ongoing Title IX investigation, a variety of students related to the incident are called upon to share their perspectives, confronting difficult questions in the process. What role does intent play when it comes to sexual assault? Is consent really so black and white? And what is the true meaning of “justice”? As the students grapple with these ideas, everything they thought they knew begins to unravel—because the truth might be a lot more complicated than anyone wants to admit.]',imgs:['images/he1.jpg','images/he2.jpg','images/he3.jpg'],video:''},
- {id:'play-three',title:'[The List]',text:'[Lily had two best friends, Angela and Cori. Angela and Cori connected instantly when they met but now, eight years later, they have completely fallen out of touch. When Lily suddenly commits suicide, Angela arrives at her funeral only to be greeted by Cori who tells her she is on The List—and she can’t come inside.]',imgs:['images/list1.jpg','images/list2.jpg','images/list3.jpg'],video:''}
-
+ {id:'hope-springs-internal',title:`Hope Springs Internal`,text:`It's 2008 and fourteen-year-old Charlotte, a self-proclaimed “performance artist,” is about to get her big break at the Chicago Middle School Arts Festival. Unfortunately for Charlotte, her Mom and her two sisters—Darcy, an ex-ballerina, and Amelia, a precocious violin “prodigy”—just don’t understand her. If only her Dad, who’s busy helping Obama get elected, would show up and rescue her. . . Part family drama, part wacky comedy, and part coming-of-age story, Hope Springs Internal is an angst-filled journey into girlhood, politics, and what it means to be an artist.`,imgs:[`images/hope1.jpg`,`images/hope2.jpg`,`images/hope3.jpg`],video:'',
+  history:[`Production, Girl Dirty Theater Company, The Makers Space, February 2026`,`Production, The Chain Theater, July 2025 (prod. LuckyBra Comedy)`,`Staged Reading, The Edge Off-Broadway, April 2025 (prod. Black Cat Theatre)`],historyLabel:`Production history`,awards:[`Breaking & Entering Theater Co, Rooftop Reading Series, Finalist, 2025`,`2022 James E. Michael Prize in Playwriting (Kenyon College Award)`],npe:'https://newplayexchange.org/script/2791139/hope-springs-internal'},
+ {id:'hes-not-like-that',title:`He's Not Like That`,text:`Max, a member of the Rho Kappa fraternity, has just been accused of rape by his ex-girlfriend Jessica. As part of an ongoing Title IX investigation, a variety of students related to the incident are called upon to share their perspectives, confronting difficult questions in the process. What role does intent play when it comes to sexual assault? Is consent really so black and white? And what is the true meaning of “justice”? As the students grapple with these ideas, everything they thought they knew begins to unravel—because the truth might be a lot more complicated than anyone wants to admit.`,imgs:[`images/he1.jpg`,`images/he2.jpg`,`images/he3.jpg`],video:'',
+  history:[`Staged Reading with RE/VENUE at A.R.T/NY Theaters, April 2025`,`Staged Reading, Valdez Theater Conference, June 2025`],historyLabel:`Production and development history`,awards:[`Downtown Urban Arts Festival, Finalist, 2025`,`Waterworks, LiveArts, Finalist, 2025`,`All It Takes Is One Act, A is For, Finalist, 2025`],npe:'https://newplayexchange.org/script/2791813/hes-not-like-that'},
+ {id:'the-list',title:`The List`,text:`Lily had two best friends, Angela and Cori. Angela and Cori connected instantly when they met but now, eight years later, they have completely fallen out of touch. When Lily suddenly commits suicide, Angela arrives at her funeral only to be greeted by Cori who tells her she is on The List—and she can’t come inside.`,imgs:[`images/list1.jpg`,`images/list2.jpg`,`images/list3.jpg`],video:'',
+  history:[`Production, The Tank, November 2026`,`Production, The Rat NYC, dir. Natalie Thomas`,`Production, Stone Circle Theater, March 2024, dir. Eleanor Evans-Wickberg`,`Staged Reading, 938 Collective, October 2023, dir. Eleanor Evans-Wickberg`],historyLabel:`Production history`,awards:[],npe:'https://newplayexchange.org/script/2790978/the-list'}
 ];
 const shorts=[{title:'[Short Play 1]',text:'[One or two lines.]'},{title:'[Short Play 2]',text:'[One or two lines.]'},{title:'[Short Play 3]',text:'[One or two lines.]'}];
 const films=[
- {id:'film-1',title:'[Change in Law]',text:'[Directed by Professor Jonathon Tazewell as part of “COVID-19 Inspired short films”]',img:'images/film-1.jpg',video:'https://www.kenyon.edu/events/kenyon-film-festival/2021-05-09/'},
- {id:'film-2',title:'[Chad, I Love You]',text:'[The death of a girlfriend brings up tension between three characters ]',img:'images/film-2.jpg',video:' https://vimeo.com/193080980'},
- {id:'film-3',title:'[Film Title 3]',text:'[Description.]',img:'images/film-3.jpg',video:'https://vimeo.com/eleanorew'},
- {id:'film-4',title:'[Film Title 4]',text:'[Description.]',img:'images/film-4.jpg',video:'https://vimeo.com/eleanorew'}
+ {id:'film-1',title:`Change in Law`,text:`Directed by Professor Jonathon Tazewell as part of “COVID-19 Inspired short films.”`,img:'images/film-1.jpg',video:'https://www.kenyon.edu/events/kenyon-film-festival/2021-05-09/'},
+ {id:'film-2',title:`Chad, I Love You`,text:`The death of a girlfriend brings up tension between three characters.`,img:'images/film-2.jpg',video:'https://vimeo.com/193080980'},
+ {id:'film-3',title:`[Film Title 3]`,text:`[Description.]`,img:'images/film-3.jpg',video:'https://vimeo.com/eleanorew'},
+ {id:'film-4',title:`[Film Title 4]`,text:`[Description.]`,img:'images/film-4.jpg',video:'https://vimeo.com/eleanorew'}
 ];
 const photos=['images/gallery-1.jpg','images/gallery-2.jpg','images/gallery-3.jpg','images/gallery-4.jpg','images/gallery-5.jpg','images/gallery-6.jpg'];
 /* Videos: "page" is the project section the card links to (plays or film), "anchor" its id, "thumb" optional */
 const videos=[
- {title:'Dream World clip',page:'plays',anchor:'dream-world',thumb:'images/dream-world-1.jpg'},
- {title:'Film 1 clip',page:'film',anchor:'film-1',thumb:'images/film-1.jpg'}
+ {title:'Hope Springs Internal clip',page:'plays',anchor:'hope-springs-internal',thumb:'images/hope1.jpg'},
+ {title:'Change in Law',page:'film',anchor:'film-1',thumb:'images/film-1.jpg'},
+ {title:'Chad, I Love You',page:'film',anchor:'film-2',thumb:'images/film-2.jpg'}
 ];
 /* ================================== */
 
@@ -169,9 +167,11 @@ $('#yr').textContent=new Date().getFullYear();
 $('#bigName').innerHTML='Eleanor Evans Wickberg'.split(' ').map(w=>'<span style="white-space:nowrap">'+[...w].map(c=>'<span aria-hidden="true">'+c+'</span>').join('')+'</span>').join(' ');
 
 const vidLink=v=>v?`<a class="btn alt" href="${v}" target="_blank" rel="noopener">Watch a clip</a>`:'';
+const list=(t,a)=>a&&a.length?`<details><summary>${t}</summary><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></details>`:'';
 $('#playList').innerHTML=plays.map(p=>`<article class="item" id="${p.id}">
  <div class="pic ${p.imgs.length>1?'slides':''}">${p.imgs.map((s,i)=>`<img src="${s}" alt="${p.title} photo ${i+1}" class="${i?'':'show'}" onerror="${fb}">`).join('')}</div>
- <div><h3>${p.title}</h3><p>${p.text}</p>${vidLink(p.video)}</div></article>`).join('');
+ <div><h3>${p.title}</h3><p>${p.text}</p>${list(p.historyLabel,p.history)}${list('Awards and recognition',p.awards)}
+ <a class="btn alt" href="${p.npe}" target="_blank" rel="noopener">Read on New Play Exchange</a>${vidLink(p.video)}</div></article>`).join('');
 $('#shortList').innerHTML=shorts.map(s=>`<div><h3>${s.title}</h3><p>${s.text}</p></div>`).join('');
 $('#filmList').innerHTML=films.map(f=>`<article class="item" id="${f.id}">
  <div class="pic"><img src="${f.img}" alt="Still from ${f.title}" onerror="${fb}"></div>
